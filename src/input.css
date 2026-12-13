@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bordeaux-fonce: #3b0713;
+  --color-bordeaux: #6d0f24;
+  --color-bordeaux-clair: #9f1d3a;
+}
