@@ -1,60 +1,47 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dakar Découverte</title>
-  <link rel="stylesheet" href="src/output.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dakar Découverte — Accueil</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="min-h-screen flex flex-col bg-linear-to-b from-amber-50 to-rose-100 text-stone-800">
-  <header class="bg-linear-to-r from-bordeaux-fonce via-bordeaux to-bordeaux-clair border-b-4 border-amber-400 shadow-lg">
-    <nav class="max-w-6xl mx-auto p-4 flex flex-col sm:flex-row justify-between items-center gap-3">
-      <a href="index.html" class="text-2xl font-extrabold text-amber-300 hover:text-amber-200 focus:underline">Dakar Découverte</a>
-      <div class="flex gap-6 font-medium">
-        <a href="lieux.html" class="text-amber-50 hover:text-amber-300 focus:text-amber-300 focus:underline">Les lieux</a>
-        <a href="proposer.html" class="text-amber-50 hover:text-amber-300 focus:text-amber-300 focus:underline">Proposer un lieu</a>
-      </div>
-    </nav>
+<body class="min-h-screen flex flex-col bg-[#FAF6F2] text-[#261B1D]">
+
+  <header class="bg-[#581525] text-[#FFFDF9] shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a
+        href="index.html"
+        class="text-2xl font-bold tracking-wide flex items-center gap-2.5 rounded-lg px-2 py-1 hover:text-[#F3D5C0] focus:outline-none focus:ring-2 focus:ring-[#E5BE7D] transition"
+      >
+        <span class="inline-block w-3 h-3 rounded-full bg-[#E5BE7D]"></span>
+        <span>Dakar Découverte</span>
+      </a>
+
+      <nav aria-label="Navigation principale" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+        <a
+          href="index.html"
+          class="px-3.5 py-2 rounded-lg text-sm font-medium bg-[#7A2338] text-[#FFFDF9] hover:bg-[#8E2A42] focus:outline-none focus:ring-2 focus:ring-[#E5BE7D] transition"
+        >
+          Accueil
+        </a>
+        <a
+          href="lieu.html"
+          class="px-3.5 py-2 rounded-lg text-sm font-medium text-[#F6E8E2] hover:bg-[#7A2338] hover:text-white focus:outline-none focus:ring-2 focus:ring-[#E5BE7D] transition"
+        >
+          Liste des lieux
+        </a>
+        <a
+          href="proposer.html"
+          class="px-4 py-2 rounded-lg text-sm font-semibold bg-[#E5BE7D] text-[#3B0D18] hover:bg-[#EED09B] focus:outline-none focus:ring-2 focus:ring-white transition"
+        >
+          Proposer un lieu
+        </a>
+      </nav>
+    </div>
   </header>
-  <main class="flex-1">
-   <section class="bg-linear-to-br from-bordeaux-fonce via-bordeaux to-bordeaux-clair text-amber-50 text-center px-4 py-24">
-  <h1 class="text-4xl md:text-6xl font-extrabold">Explorez <span class="text-amber-300">Dakar</span> autrement</h1>
-  <p class="max-w-2xl mx-auto mt-4 text-lg">Trouvez des lieux à découvrir dans la région de Dakar.</p>
-  <a href="lieux.html" class="inline-block mt-8 bg-linear-to-r from-amber-200 to-amber-400 text-bordeaux-fonce font-bold px-8 py-3 rounded-full shadow-lg hover:brightness-110 focus:ring-4 focus:ring-amber-100">Voir les lieux</a>
-</section>
-    <section class="max-w-6xl mx-auto px-4 py-12">
-  <h2 class="text-3xl font-bold text-center text-bordeaux mb-8">Lieux à la une</h2>
-  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-    <article class="bg-linear-to-b from-white to-amber-50 border border-amber-300 rounded-2xl shadow-md overflow-hidden hover:shadow-2xl hover:-translate-y-1 transition">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mosqu%C3%A9e%20de%20la%20divinit%C3%A9%20Dakar%2001.jpg?width=600" alt="Mosquée de la Divinité" class="w-full h-48 object-cover">
-      <div class="p-5">
-        <span class="inline-block bg-linear-to-r from-bordeaux to-bordeaux-clair text-amber-100 text-xs font-bold px-3 py-1 rounded-full">Culture</span>
-        <h3 class="mt-2 text-xl font-bold text-bordeaux-fonce">Mosquée de la Divinité</h3>
-        <p class="text-sm text-stone-500">Ouakam, Dakar</p>
-        <p class="mt-2">Une mosquée au bord de l'océan.</p>
-      </div>
-    </article>
-    <article class="bg-linear-to-b from-white to-amber-50 border border-amber-300 rounded-2xl shadow-md overflow-hidden hover:shadow-2xl hover:-translate-y-1 transition">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mamelles%20lighthouse%20-%20Dakar.jpg?width=600" alt="Phare des Mamelles" class="w-full h-48 object-cover">
-      <div class="p-5">
-        <span class="inline-block bg-linear-to-r from-bordeaux to-bordeaux-clair text-amber-100 text-xs font-bold px-3 py-1 rounded-full">Nature</span>
-        <h3 class="mt-2 text-xl font-bold text-bordeaux-fonce">Phare des Mamelles</h3>
-        <p class="text-sm text-stone-500">Les Mamelles, Ouakam</p>
-        <p class="mt-2">Un phare avec vue sur Dakar.</p>
-      </div>
-    </article>
-    <article class="bg-linear-to-b from-white to-amber-50 border border-amber-300 rounded-2xl shadow-md overflow-hidden hover:shadow-2xl hover:-translate-y-1 transition">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20des%20civilisations%20noires%202022.jpg?width=600" alt="Musée des Civilisations noires" class="w-full h-48 object-cover">
-      <div class="p-5">
-        <span class="inline-block bg-linear-to-r from-bordeaux to-bordeaux-clair text-amber-100 text-xs font-bold px-3 py-1 rounded-full">Culture</span>
-        <h3 class="mt-2 text-xl font-bold text-bordeaux-fonce">Musée des Civilisations noires</h3>
-        <p class="text-sm text-stone-500">Dakar-Plateau</p>
-        <p class="mt-2">Un musée consacré aux cultures noires.</p>
-      </div>
-    </article>
-  </div>
-</section>
-  </main>
-  <footer class="bg-linear-to-r from-bordeaux-fonce to-bordeaux text-amber-100 text-center p-6">  Dakar Découverte</footer>
+
+  <main class="flex-1"></main>
+
 </body>
 </html>
